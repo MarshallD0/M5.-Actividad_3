@@ -1,0 +1,301 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #1c2330;
+  background: #86aefc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+code {
+  background: #ff7a5f;
+  border: 1px solid #c7d8ff;
+  border-radius: 6px;
+  padding: 0.08rem 0.35rem;
+}
+
+.app-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.hero {
+  border: 1px solid #68a9ff;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #ffffff, #f7fbff);
+  padding: 22px;
+  margin-bottom: 18px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4d6790;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+}
+
+.hero p:last-child {
+  margin-bottom: 0;
+  color: #44526a;
+  max-width: 760px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.stat-card,
+.panel,
+.search-bar {
+  border: 1px solid #dbe4f0;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.stat-card {
+  padding: 14px 16px;
+}
+
+.stat-card span {
+  display: block;
+  color: #5d6f8f;
+  margin-bottom: 6px;
+}
+
+.stat-card strong {
+  font-size: 1.3rem;
+}
+
+.search-bar {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+}
+
+.search-bar span {
+  font-weight: 600;
+}
+
+.search-bar input {
+  border: 1px solid #c8d7ea;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 420px) 1fr;
+  gap: 16px;
+}
+
+.panel {
+  padding: 14px;
+}
+
+.post-list {
+  display: grid;
+  gap: 10px;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.post-card {
+  width: 100%;
+  text-align: left;
+  border: 1px solid #dbe4f0;
+  background: #fbfdff;
+  border-radius: 12px;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.post-card:hover {
+  border-color: #9bb7e8;
+  background: #f4f8ff;
+}
+
+.post-card.selected {
+  border-color: #3578e5;
+  background: #eef4ff;
+}
+
+.post-card-id {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #5873a0;
+  font-size: 0.84rem;
+}
+
+.post-card strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.post-card p,
+.detail-body,
+.comment-card p {
+  margin: 0;
+  color: #44526a;
+  line-height: 1.6;
+}
+
+.detail-panel h2 {
+  margin: 8px 0 10px;
+  font-size: 1.7rem;
+}
+
+.comments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 12px;
+}
+
+.comments-header h3 {
+  margin: 0;
+}
+
+.comment-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.comment-card {
+  border: 1px solid #dbe4f0;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fbfdff;
+}
+
+.comment-card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.comment-card span {
+  display: block;
+  margin-bottom: 8px;
+  color: #5d6f8f;
+  font-size: 0.92rem;
+}
+
+.empty-state {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  min-height: 280px;
+}
+
+.error-text {
+  color: #b42318;
+}
+
+.post-form {
+  border: 1px solid #dbe4f0;
+  border-radius: 14px;
+  background: #fff;
+  padding: 16px;
+  margin-bottom: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+.post-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  border: 1px solid #c8d7ea;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+}
+
+.post-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #3578e5;
+}
+.btn-primary:hover:not(:disabled) {
+  background: #2a5fb8;
+}
+
+.btn-success {
+  background: #16a34a;
+}
+.btn-success:hover:not(:disabled) {
+  background: #118a3e;
+}
+
+.btn-danger {
+  background: #dc2626;
+}
+.btn-danger:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.btn-secondary {
+  background: #6b7280;
+}
+.btn-secondary:hover:not(:disabled) {
+  background: #4b5563;
+}
+
+@media (max-width: 920px) {
+  .stats-grid,
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .post-list {
+    max-height: none;
+  }
+}
